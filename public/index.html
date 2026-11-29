@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Концерт Diagn0z — 15 декабря, 18:00</title>
+<style>
+:root{--bg:#f3f0ea;--fg:#15121a;--mut:#645e6c;--card:#fff;--acc:#d6204a;--acc2:#6a2cff;--line:#ddd6cc;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b0910;--fg:#f4f0f8;--mut:#a59fae;--card:#17131f;--acc:#ff2f63;--acc2:#8e5bff;--line:#2b2536}}
+:root[data-theme="dark"]{--bg:#0b0910;--fg:#f4f0f8;--mut:#a59fae;--card:#17131f;--acc:#ff2f63;--acc2:#8e5bff;--line:#2b2536}
+*{box-sizing:border-box}html,body{margin:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+section{max-width:640px;margin:0 auto;padding:44px 20px}
+.hero{min-height:88vh;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden;max-width:none;background:radial-gradient(circle at 80% 10%,color-mix(in srgb,var(--acc2) 45%,transparent),transparent 55%),radial-gradient(circle at 10% 90%,color-mix(in srgb,var(--acc) 40%,transparent),transparent 55%)}
+.hero>div{max-width:600px;margin:0 auto;width:100%}
+.tag{color:var(--acc);font-weight:800;letter-spacing:.18em;text-transform:uppercase;font-size:13px}
+h1{font:900 clamp(54px,18vw,110px)/.92 Impact,"Arial Black",sans-serif;text-transform:uppercase;margin:12px 0 18px;position:relative}
+h1 span{color:var(--acc)}
+h1::before,h1::after{content:attr(data-t);position:absolute;left:0;top:0;opacity:.55;pointer-events:none}
+h1::before{color:var(--acc2);transform:translate(3px,0);clip-path:inset(0 0 55% 0);animation:gl 3s infinite steps(1)}
+h1::after{color:var(--acc);transform:translate(-3px,0);clip-path:inset(55% 0 0 0);animation:gl 2.4s infinite steps(1) reverse}
+@keyframes gl{0%,90%{transform:translate(0)}92%{transform:translate(6px,-2px)}95%{transform:translate(-5px,2px)}}
+@media (prefers-reduced-motion:reduce){h1::before,h1::after{animation:none;display:none}}
+.lead{font-size:19px;max-width:30em;margin:0 0 22px}
+.when{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+.chip{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-weight:700}
+.cd{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:24px}
+.cd div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 4px;text-align:center}
+.cd b{display:block;font:800 30px/1.1 Impact,"Arial Black",sans-serif}.cd small{color:var(--mut);font-size:12px}
+.cta{display:inline-block;background:var(--acc);color:#fff;text-decoration:none;font-weight:800;padding:16px 28px;border-radius:12px;font-size:17px;border:0;cursor:pointer;font-family:inherit}
+.hot{margin-top:14px;color:var(--mut);font-size:14px}.hot b{color:var(--acc)}
+h2{font:900 30px/1.1 Impact,"Arial Black",sans-serif;text-transform:uppercase;margin:0 0 6px}
+.sub{color:var(--mut);margin:0 0 22px}
+.grid{display:grid;gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.card h3{margin:0 0 4px;font-size:18px}.card p{margin:0;color:var(--mut)}
+.num{color:var(--acc);font:900 28px Impact,"Arial Black",sans-serif}
+.steps .card{display:flex;gap:14px;align-items:flex-start}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}
+summary{font-weight:700;cursor:pointer}details p{margin:8px 0 0;color:var(--mut)}
+.bar{height:12px;border-radius:6px;background:var(--line);overflow:hidden;margin:10px 0 6px}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--acc2),var(--acc));transition:width .5s}
+.left{color:var(--mut)}.left b{color:var(--fg);font-size:26px}
+label{display:block;font-size:14px;color:var(--mut);margin:14px 0 6px}
+input,select{width:100%;padding:13px;font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:10px}
+.btn{width:100%;margin-top:18px}.ghost{background:none;color:var(--mut);border:1px solid var(--line);margin-top:10px}
+.cta:disabled{opacity:.5;cursor:default}
+.msg{margin-top:12px;font-size:14px;min-height:20px}.ok{color:#1f9d55}.err{color:var(--acc)}
+.admin{font-size:14px}.admin li{padding:4px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.fix[hidden],.cta[hidden]{display:none}
+footer{text-align:center;color:var(--mut);font-size:13px;padding:10px 20px 40px}
+.fix{position:fixed;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom,0px));z-index:5;max-width:616px;margin:0 auto;text-align:center;display:block;box-shadow:0 8px 30px rgba(0,0,0,.35)}
+</style>
+</head>
+<body>
+<section class="hero"><div>
+  <div class="tag">Живой концерт · 60 мест</div>
+  <h1 data-t="Diagn0z">Diagn<span>0</span>z</h1>
+  <p class="lead">Один вечер. Один зал на 60 человек. Звук, который слышишь грудной клеткой, и ощущение, что музыка играет только для тебя.</p>
+  <div class="when"><span class="chip">📅 15 декабря</span><span class="chip">🕕 18:00</span><span class="chip">🎟 всего 60 билетов</span></div>
+  <div class="cd" id="cd"><div><b id="d">0</b><small>дней</small></div><div><b id="h">0</b><small>часов</small></div><div><b id="m">0</b><small>минут</small></div><div><b id="s">0</b><small>секунд</small></div></div>
+  <a class="cta" href="#book">Забронировать билет</a>
+  <div class="hot" id="hot">Загружаем остаток билетов…</div>
+</div></section>
+
+<section>
+  <h2>Почему нельзя пропустить</h2>
+  <p class="sub">Это не очередной большой зал, где артист — точка на сцене.</p>
+  <div class="grid">
+    <div class="card"><h3>🔥 Камерный формат</h3><p>Всего 60 человек. Вы стоите так близко, что видите каждую эмоцию и чувствуете каждый удар баса.</p></div>
+    <div class="card"><h3>🎧 Звук без компромиссов</h3><p>Маленькая аудитория — значит звук настроен под всех, а не «где-то там в середине».</p></div>
+    <div class="card"><h3>⚡ Один раз, один вечер</h3><p>Повтора не будет. Тот, кто был, расскажет. Тот, кто не успел, будет слушать рассказы.</p></div>
+    <div class="card"><h3>🤝 Свои люди</h3><p>Вы окажетесь среди тех, кто пришёл именно за этой музыкой. Вечер, после которого находят друзей.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Как это работает</h2>
+  <p class="sub">Три шага, без регистраций и лишних приложений.</p>
+  <div class="grid steps">
+    <div class="card"><span class="num">01</span><div><h3>Бронируете</h3><p>Имя, почта и количество билетов — до 4 на человека. Это занимает полминуты.</p></div></div>
+    <div class="card"><span class="num">02</span><div><h3>Получаете билет</h3><p>Электронный билет приходит на указанную почту. Покажите его на входе с телефона.</p></div></div>
+    <div class="card"><span class="num">03</span><div><h3>Приходите 15 декабря</h3><p>Начало в 18:00. Лучше приходить заранее, чтобы занять лучшее место.</p></div></div>
+  </div>
+</section>
+
+<section id="book">
+  <h2>Твой билет</h2>
+  <p class="sub">Билеты не резервируются бесконечно: когда 60 мест заняты, всё закрывается.</p>
+  <div class="card">
+    <div class="left"><b id="left">—</b> <span id="leftTxt">из 60 билетов осталось</span></div>
+    <div class="bar"><i id="fill"></i></div>
+    <label for="name">Имя</label>
+    <input id="name" maxlength="60" autocomplete="name" placeholder="Как вас записать">
+    <label for="email">Почта для билета</label>
+    <input id="email" type="email" maxlength="100" autocomplete="email" placeholder="you@example.com">
+    <label for="qty">Количество билетов</label>
+    <select id="qty"></select>
+    <button class="cta btn" id="book-btn">Забронировать</button>
+    <button class="cta btn ghost" id="cancel" hidden>Отменить бронь</button>
+    <div class="msg" id="msg"></div>
+  </div>
+</section>
+
+<section>
+  <h2>Частые вопросы</h2>
+  <p class="sub">&nbsp;</p>
+  <details><summary>Сколько билетов можно взять?</summary><p>До 4 на одного человека, чтобы хватило как можно большему числу желающих.</p></details>
+  <details><summary>Можно отменить бронь?</summary><p>Да, на этой странице в любой момент до концерта. Место сразу вернётся в продажу.</p></details>
+  <details><summary>Во сколько начало?</summary><p>15 декабря в 18:00. Приходите чуть раньше.</p></details>
+  <details><summary>Что показывать на входе?</summary><p>Электронный билет с телефона, который придёт на вашу почту.</p></details>
+</section>
+
+<footer>Концерт Diagn0z · 15 декабря, 18:00 · 60 мест</footer>
+<a class="cta fix" id="fix" href="#book" hidden>🎟 Забронировать · осталось <span id="fl">—</span></a>
+
+<script>
+const TOTAL=60,$=id=>document.getElementById(id);
+let left=null;
+function say(t,c){const m=$("msg");m.textContent=t;m.className="msg "+(c||"")}
+const target=new Date(new Date().getFullYear()>2026?2027:2026,11,15,18,0,0);
+function tick(){let ms=target-new Date();if(ms<0)ms=0;const s=Math.floor(ms/1000);
+$("d").textContent=Math.floor(s/86400);$("h").textContent=Math.floor(s%86400/3600);$("m").textContent=Math.floor(s%3600/60);$("s").textContent=s%60}
+tick();setInterval(tick,1000);
+new IntersectionObserver(e=>{$("fix").hidden=e[0].isIntersecting},{threshold:.1}).observe($("book"));
+function render(){
+  if(left===null)return;
+  const sold=TOTAL-left;
+  $("left").textContent=left;$("fl").textContent=left;$("fill").style.width=Math.min(100,sold/TOTAL*100)+"%";
+  $("hot").textContent=left===0?"Билеты закончились":left<=15?"Осталось всего "+left+" из 60 — торопитесь":"Осталось "+left+" из 60 билетов";
+  const sel=$("qty"),cur=sel.value;sel.textContent="";
+  for(let i=1;i<=Math.min(4,left);i++){const o=document.createElement("option");o.value=i;o.textContent=i;sel.appendChild(o)}
+  if(cur&&+cur<=left)sel.value=cur;
+  $("book-btn").disabled=left===0;
+}
+async function load(){try{const r=await fetch("/api/left");left=(await r.json()).left;render()}catch(e){}}
+$("cancel").hidden=true;
+$("book-btn").onclick=async()=>{
+  const name=$("name").value.trim(),email=$("email").value.trim(),qty=+$("qty").value;
+  if(!name){say("Введите имя.","err");return}
+  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){say("Введите корректную почту.","err");return}
+  $("book-btn").disabled=true;
+  try{
+    const r=await fetch("/api/book",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({name,email,qty})});
+    const j=await r.json();
+    if(r.ok)say("Готово! Билет отправлен на "+email+". Проверьте и папку «Спам».","ok");
+    else say(j.error||"Ошибка","err");
+  }catch(e){say("Нет связи с сервером. Попробуйте ещё раз.","err")}
+  await load();
+};
+load();setInterval(load,15000);
+</script>
+</body>
+</html>
